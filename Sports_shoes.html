@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="men_shoes.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sports Shoes</title>
+</head>
+
+<body>
+  <iframe src="header.html" width="100%" height="130" style="border: none;"></iframe>
+
+  <h1 align="center">Sport's Shoes<span style="color:red;"> Collection</span></h1>
+
+  <div class="products">
+    <!-- Product 1 -->
+    <div class="card">
+      <img src="https://www.shoperclub.com/public/uploads/all/50gAqWwYvumAxtrZPTW6ZcaVEDZffXpVdYye4tzF.jpg" alt="Campus Shoes">
+      <h3>Campus Shoes</h3>
+      <p>₹3500</p>
+      <input type="number" min="1" value="1" id="qty1">
+      <button
+        onclick="addToCart('Campus Shoes', 3500, document.getElementById('qty1').value, 'https://www.shoperclub.com/public/uploads/all/50gAqWwYvumAxtrZPTW6ZcaVEDZffXpVdYye4tzF.jpg')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="card">
+      <img src="https://assets.ajio.com/medias/sys_master/root/20210216/7gmE/602ae3c2f997dd5c40f1647f/-473Wx593H-460818212-white-MODEL.jpg"
+        alt=" Campus Shoes">
+      <h3>Campus Shoes</h3>
+      <p>₹4200</p>
+      <input type="number" min="1" value="1" id="qty2">
+      <button
+        onclick="addToCart('Campus Shoes', 4200, document.getElementById('qty2').value, 'https://assets.ajio.com/medias/sys_master/root/20210216/7gmE/602ae3c2f997dd5c40f1647f/-473Wx593H-460818212-white-MODEL.jpg')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="card">
+      <img src="https://redtape.com/cdn/shop/files/RSO3630_1.jpg?v=1754301939" alt="Puma Street">
+      <h3>Puma shoes</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty3">
+      <button
+        onclick="addToCart('Puma Shoes', 2800, document.getElementById('qty3').value, 'https://redtape.com/cdn/shop/files/RSO3630_1.jpg?v=1754301939')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="card">
+      <img src="https://m.media-amazon.com/images/I/81oUJpHXEML._UY900_.jpg" alt="Nike Air">
+      <h3>Nike Air</h3>
+      <p>₹3500</p>
+      <input type="number" min="1" value="1" id="qty4">
+      <button
+        onclick="addToCart('Nike Air', 3500, document.getElementById('qty4').value, 'https://m.media-amazon.com/images/I/81oUJpHXEML._UY900_.jpg')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="card">
+      <img src="https://img.joomcdn.net/4a44c90e321cdadd0966766f17f78736c6a10ea6_original.jpeg">
+      <h3>Casual Sports Shoes</h3>
+      <p>₹4200</p>
+      <input type="number" min="1" value="1" id="qty5">
+      <button
+        onclick="addToCart('Casual Sports Shoes', 4200, document.getElementById('qty5').value, 'https://img.joomcdn.net/4a44c90e321cdadd0966766f17f78736c6a10ea6_original.jpeg')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="card">
+      <img src="https://d2lo0tepqt73yr.cloudfront.net/R1714%20F021/65_1739612379270.png"
+        alt="Red Chief Sports">
+      <h3>Red Chief Sports</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty6">
+      <button
+        onclick="addToCart('Red Chief Sports', 2800, document.getElementById('qty6').value, 'https://d2lo0tepqt73yr.cloudfront.net/R1714%20F021/65_1739612379270.png')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 7 -->
+    <div class="card">
+      <img
+        src="https://abrosshoes.com/cdn/shop/files/Black_0001_000A2970.jpg?v=1756296587&width=1600"
+        alt="Puma Street">
+      <h3>Puma Shoes</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty7">
+      <button
+        onclick="addToCart('Puma Street', 2800, document.getElementById('qty7').value, 'https://abrosshoes.com/cdn/shop/files/Black_0001_000A2970.jpg?v=1756296587&width=1600')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 8 -->
+    <div class="card">
+      <img src="https://redtape.com/cdn/shop/files/RSO3635_1.jpg?v=1754301934"
+        alt="Nike Shoes">
+      <h3>Nike Shoes</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty8">
+      <button
+        onclick="addToCart('Nike Shoes', 2800, document.getElementById('qty8').value, 'https://redtape.com/cdn/shop/files/RSO3635_1.jpg?v=1754301934')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 9 -->
+    <div class="card">
+      <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/310147/13/sv01/fnd/IND/fmt/png/PWR-NITRO%E2%84%A2-SQD-2-Women's-Training-Shoes">
+      <h3>Adidas Shoes </h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty9">
+      <button
+        onclick="addToCart('Adidas Shoes', 2800, document.getElementById('qty9').value, 'https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/310147/13/sv01/fnd/IND/fmt/png/PWR-NITRO%E2%84%A2-SQD-2-Women')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 10 -->
+    <div class="card">
+      <img
+        src="https://5.imimg.com/data5/FP/WV/MY-62197866/jordan-red-black-shoes-500x500.jpg"
+        alt="Jordan Shoes">
+      <h3>Jordan Shoes</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty10">
+      <button
+        onclick="addToCart('Jordan Shoes', 2800, document.getElementById('qty10').value, 'https://5.imimg.com/data5/FP/WV/MY-62197866/jordan-red-black-shoes-500x500.jpg')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 11 -->
+    <div class="card">
+      <img
+        src="https://5.imimg.com/data5/BB/CV/SQ/SELLER-74573575/air-jordan-casual-shoes.jpg"
+        alt="Puma Street">
+      <h3>Puma Street</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty11">
+      <button
+        onclick="addToCart('Puma Street', 2800, document.getElementById('qty11').value, 'https://5.imimg.com/data5/BB/CV/SQ/SELLER-74573575/air-jordan-casual-shoes.jpg')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 12 -->
+    <div class="card">
+      <img
+        src="https://img.kwcdn.com/product/fancy/fe46950a-64e4-4ec1-a223-6111619a9cfb.jpg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp"
+        alt="Saucony Us">
+      <h3>Saucony Us</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty12">
+      <button
+        onclick="addToCart('Saucony Us', 2800, document.getElementById('qty12').value, 'https://img.kwcdn.com/product/fancy/fe46950a-64e4-4ec1-a223-6111619a9cfb.jpg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp')">Add
+        to Cart</button>
+    </div>
+    <!-- Product 13 -->
+    <div class="card">
+      <img
+        src="https://i.pinimg.com/736x/08/aa/37/08aa3703d276f9333a4c243dea07a291.jpg"
+        alt="Sports Shoes">
+      <h3>Sports Shoes</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty12">
+      <button
+        onclick="addToCart('Sports Shoes', 2800, document.getElementById('qty12').value, 'https://i.pinimg.com/736x/08/aa/37/08aa3703d276f9333a4c243dea07a291.jpg')">Add
+        to Cart</button>
+    </div>
+  </div>
+
+  
+  <script>
+    function addToCart(name, price, qty, image) {
+      qty = parseInt(qty);
+      if (isNaN(qty) || qty <= 0) {
+        alert("Please enter a valid quantity");
+        return;
+      }
+
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      let existing = cart.find(item => item.image === image);
+
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        cart.push({ name, price, qty, image });
+      }
+
+      localStorage.setItem("cart", JSON.stringify(cart));
+      alert(name + " added to cart!");
+    }
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Page 2 - Cart</title>
+</head>
+<body>
+
+<h1>Your Cart</h1>
+
+<table border="1" id="cart-table">
+  <tr>
+    <th>Image</th>
+    <th>Name</th>
+    <th>Size</th>
+    <th>Quantity</th>
+    <th>Price</th>
+    <th>Actions</th>
+  </tr>
+</table>
+
+<h2 id="total"></h2>
+
+<script>
+function loadCart() {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let table = document.getElementById("cart-table");
+
+    // Clear existing rows except header
+    table.innerHTML = `
+      <tr>
+        <th>Image</th>
+        <th>Name</th>
+        <th>Size</th>
+        <th>Quantity</th>
+        <th>Price</th>
+        <th>Actions</th>
+      </tr>
+    `;
+
+    let total = 0;
+
+    cart.forEach((item, index) => {
+        let row = table.insertRow();
+        row.innerHTML = `
+            <td><img src="${item.image}" width="60"></td>
+            <td>${item.name}</td>
+            <td>${item.size}</td>
+            <td>${item.quantity}</td>
+            <td>₹${item.price}</td>
+            <td><button onclick="removeItem(${index})">Remove</button></td>
+        `;
+        total += item.price * item.quantity;
+    });
+
+    document.getElementById("total").innerText = "Total: ₹" + total;
+}
+
+function removeItem(index) {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    cart.splice(index, 1);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    loadCart();
+}
+
+document.addEventListener("DOMContentLoaded", loadCart);
+</script>
+
+</body>
+</html>

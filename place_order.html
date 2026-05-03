@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Place Order</title>
+  <link rel="stylesheet" href="cart.css"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+    input, select, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    button {
+      background: #000000;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #353535;
+    }
+    .error {
+      color: red;
+      font-size: 14px;
+      margin-top: -10px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+    <iframe src="header.html" width="100%" height="130" style="border: none;"></iframe>
+
+  <h1>📝 Place Your Order</h1>
+  <form id="orderForm" onsubmit="return validateForm()">
+    
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" required>
+    <div class="error" id="nameError"></div>
+
+    <label for="address">Address</label>
+    <textarea id="address" name="address" rows="3" required></textarea>
+    <div class="error" id="addressError"></div>
+
+    <label for="pincode">Pincode</label>
+    <input type="text" id="pincode" name="pincode" maxlength="6" required>
+    <div class="error" id="pincodeError"></div>
+
+    <label for="phone">Phone Number</label>
+    <input type="text" id="phone" name="phone" maxlength="10" required>
+    <div class="error" id="phoneError"></div>
+
+    <label for="payment">Payment Method</label>
+    <select id="payment" name="payment" required>
+      <option value="">--Select--</option>
+      <option value="COD">Cash on Delivery</option>
+      <option value="UPI">UPI</option>
+      <option value="Card">Credit/Debit Card</option>
+    </select>
+    <div class="error" id="paymentError"></div>
+
+    <button type="submit">Confirm Order</button>
+  </form>
+
+  <script>
+function validateForm() {
+  let valid = true;
+
+  // Name
+  const name = document.getElementById("name").value.trim();
+  if (name.length < 3) {
+    document.getElementById("nameError").innerText = "Name must be at least 3 characters.";
+    valid = false;
+  } else {
+    document.getElementById("nameError").innerText = "";
+  }
+
+  // Address
+  const address = document.getElementById("address").value.trim();
+  if (address.length < 5) {
+    document.getElementById("addressError").innerText = "Address must be at least 5 characters.";
+    valid = false;
+  } else {
+    document.getElementById("addressError").innerText = "";
+  }
+
+  // Pincode
+  const pincode = document.getElementById("pincode").value.trim();
+  if (!/^[0-9]{6}$/.test(pincode)) {
+    document.getElementById("pincodeError").innerText = "Enter a valid 6-digit pincode.";
+    valid = false;
+  } else {
+    document.getElementById("pincodeError").innerText = "";
+  }
+
+  // Phone
+  const phone = document.getElementById("phone").value.trim();
+  if (!/^[0-9]{10}$/.test(phone)) {
+    document.getElementById("phoneError").innerText = "Enter a valid 10-digit phone number.";
+    valid = false;
+  } else {
+    document.getElementById("phoneError").innerText = "";
+  }
+
+  // Payment
+  const payment = document.getElementById("payment").value;
+  if (payment === "") {
+    document.getElementById("paymentError").innerText = "Please select a payment method.";
+    valid = false;
+  } else {
+    document.getElementById("paymentError").innerText = "";
+  }
+
+  // If all good
+  if (valid) {
+    alert("✅ Order placed successfully!");
+    window.top.location.href = "index.php"; // redirect after alert
+    return false; // prevent form default submit, since we redirect
+  }
+
+  return false; // still block if invalid
+}
+</script>
+
+
+</body>
+</html>

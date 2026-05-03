@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Register Portal</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            color: #333;
+        }
+
+        button {
+            background-color: #111;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+
+        button:hover {
+            background-color: #6d6868;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div style="border: 5px solid black; padding: 20px; width: 300px; margin: auto;">
+
+        <h2 align="center">Registration for Events</h2>
+
+        <form action="#" method="post" style="max-width: 400px; margin: auto;">
+
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+            
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your Email"><br><br>
+
+            <label for="Events">Events:</label>
+            <select onchange="location = this.value;">
+                <option value="#">--Select--</option>
+                <option value="#">Art & craft</option>
+                <option value="#">Rangoli</option>
+                <option value="#">Group Dance</option>
+                <option value="#">Solo Dance</option>
+                <option value="#">Group Singing</option>
+                <option value="#">Solo singing</option>
+                <option value="#">Drama</option>
+                <option value="#">Skit</option>
+
+
+
+
+
+            </select>
+            <br><br>
+            <button type="submit">Register</button>
+
+        </form>
+
+    </div>
+</body>
+
+</html>

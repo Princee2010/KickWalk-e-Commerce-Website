@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>KickWalk | Events & Community</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="kickwalk.css"> <!-- 🔹 Use your main CSS -->
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #f4f4f4;
+    }
+    main {
+        padding: 20px;
+    }
+    h2 {
+        background: #1d3557;
+        color: white;
+        padding: 10px;
+        border-radius: 5px;
+        margin-bottom: 15px;
+    }
+    table {
+        border-collapse: collapse;
+        width: 100%;
+        margin-bottom: 40px;
+        background: white;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+    }
+    th {
+        background: #457b9d;
+        color: white;
+    }
+    tr:nth-child(even) {
+        background: #f9f9f9;
+    }
+    footer {
+        background: #1d3557;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+    }
+</style>
+</head>
+<body>
+
+<!-- 🔹 KickWalk Header -->
+<header>
+    <iframe src="header.html" width="100%" height="80px" style="border:none;"></iframe>
+</header>
+
+<main>
+    <h2>📢 KickWalk Events</h2>
+    <table id="eventsTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Event</th>
+                <th>Date</th>
+                <th>Details</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <h2>👟 Community Members</h2>
+    <table id="membersTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Fav Shoe</th>
+                <th>Joined</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</main>
+
+<!-- 🔹 KickWalk Footer -->
+<footer>
+    <p>&copy; 2025 KickWalk | All Rights Reserved</p>
+</footer>
+
+<script>
+// Events Array
+const events = [
+    { id: 1, name: "Sneaker Launch Party", date: "2025-10-10", details: "Exclusive drop of limited edition sneakers" },
+    { id: 2, name: "Winter Sale", date: "2025-12-01", details: "Up to 40% off on sports collection" },
+    { id: 3, name: "Marathon Partner Event", date: "2026-01-15", details: "KickWalk official sponsor – Free goodies!" }
+];
+
+// Members Array
+const members = [
+    { id: 201, name: "Amit Sharma", fav: "Air Jordan", joined: "2024-08" },
+    { id: 202, name: "Priya Singh", fav: "Adidas Ultraboost", joined: "2025-01" },
+    { id: 203, name: "Ravi Patel", fav: "Nike Air Max", joined: "2025-06" },
+    { id: 204, name: "Princee Bhingradiya", fav: "Puma RS-X", joined: "2025-09" }
+];
+
+// Convert to JSON + Parse
+const parsedEvents = JSON.parse(JSON.stringify(events));
+const parsedMembers = JSON.parse(JSON.stringify(members));
+
+// Display Events
+const eventsTableBody = document.querySelector("#eventsTable tbody");
+parsedEvents.forEach(event => {
+    let row = `<tr>
+        <td>${event.id}</td>
+        <td>${event.name}</td>
+        <td>${event.date}</td>
+        <td>${event.details}</td>
+    </tr>`;
+    eventsTableBody.innerHTML += row;
+});
+
+// Display Members
+const membersTableBody = document.querySelector("#membersTable tbody");
+parsedMembers.forEach(member => {
+    let row = `<tr>
+        <td>${member.id}</td>
+        <td>${member.name}</td>
+        <td>${member.fav}</td>
+        <td>${member.joined}</td>
+    </tr>`;
+    membersTableBody.innerHTML += row;
+});
+</script>
+
+</body>
+</html>

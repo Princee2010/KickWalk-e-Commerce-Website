@@ -1,0 +1,543 @@
+/* RESET & BASE STYLES */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    html {
+        font-size: 15px;
+    }
+}
+
+/* dark theme class */
+.dark-mode {
+    background-color: black;
+    color: white;
+}
+
+body {
+    margin: 0 0;
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    background: white;
+    color: black;
+    transition: background 0.3s, color 0.3s;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.2s, background 0.2s;
+}
+
+a:focus {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+}
+
+/* HEADER & NAVBAR */
+header {
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    background: #222;
+    padding: 0 32px;
+    max-width: 1800px;
+    margin: 0 auto;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 54px;
+    width: 54px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-right: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+    border: 2px solid #eee;
+    background: #fff;
+    transition: border 0.2s;
+}
+
+.logo-link:hover .logo {
+    border-color: #007bff;
+}
+
+.brand {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #fff;
+    text-shadow: 0 1px 2px #0002;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links li a {
+    color: #fafafa;
+    font-weight: 500;
+    font-size: 1.11rem;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: color .2s, background .2s;
+    display: flex;
+    align-items: center;
+}
+
+.nav-links li a[aria-current="page"],
+.nav-links li a.active {
+    color: #007bff;
+    background: #fff2;
+    font-weight: 700;
+}
+
+.nav-links li a:hover,
+.nav-links li a:focus {
+    color: #007bff;
+    background: #fff1;
+}
+
+.dropdown-parent a {
+    cursor: pointer;
+}
+
+.dropdown-parent .fa-caret-down {
+    margin-left: 5px;
+    font-size: .8em;
+}
+
+/* DROPDOWN MENU */
+.dropdown-menu {
+    position: absolute;
+    top: 115%;
+    left: 0;
+    background: #fff;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.16);
+    border-radius: 8px;
+    min-width: 190px;
+    z-index: 120;
+    padding: 0;
+    margin: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease, visibility 0.2s ease, transform 0.2s ease;
+    transform: translateY(-10px);
+}
+
+.dropdown-parent:hover .dropdown-menu,
+.dropdown-parent:focus-within .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown-menu li {
+    width: 100%;
+}
+
+.dropdown-menu li a {
+    color: #333;
+    font-size: 1rem;
+    font-weight: 400;
+    border-radius: 0;
+    padding: 11px 18px;
+    line-height: 1.6;
+    background: none;
+}
+
+.dropdown-menu li a:hover,
+.dropdown-menu li a:focus {
+    background: #f4f7fa;
+    color: #007bff;
+}
+
+/* ICON SECTION */
+.icon-section {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.icon-section a,
+.icon-section button {
+    background: none;
+    border: none;
+    color: #fff;
+    margin: 0;
+    padding: 0 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: color 0.2s;
+    border-radius: 4px;
+    line-height: 1;
+}
+
+.icon-section a:hover,
+.icon-section button:hover,
+.icon-section a:focus,
+.icon-section button:focus {
+    color: #007bff;
+    background: #2225;
+}
+
+.icon-section i {
+    font-size: 22px;
+    vertical-align: middle;
+}
+
+/* SEARCH FORM */
+.search-form {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-right: 10px;
+    border: 1.5px solid #eee;
+    transition: border 0.2s;
+    box-shadow: 0 1px 5px #2222;
+}
+
+.search-form:focus-within {
+    border: 1.5px solid #007bff;
+}
+
+.search-form input {
+    border: none;
+    outline: none;
+    padding: 7px 12px 7px 16px;
+    font-size: 1em;
+    border-radius: 20px 0 0 20px;
+    min-width: 110px;
+    background: none;
+    color: #232323;
+}
+
+.search-form button {
+    background: none;
+    border: none;
+    color: #007bff;
+    padding: 0 12px 0 4px;
+    border-radius: 0 20px 20px 0;
+    font-size: 1em;
+    cursor: pointer;
+    outline: none;
+    transition: background 0.2s;
+}
+
+.search-form button:hover,
+.search-form button:focus {
+    background: #e8eaf6;
+    color: #222;
+}
+
+/* MOBILE MENU & RESPONSIVE */
+.dropdown-toggle {
+  display: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.dropdown-toggle:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.dropdown-toggle .fa-bars {
+  font-size: 24px;
+}
+
+.dropdown-toggle:focus {
+  outline: 2px solid #007bff;
+  outline-offset: 2px;
+}
+
+/* Mobile-first responsive design */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 0 20px;
+  }
+  
+  .nav-links {
+    gap: 16px;
+  }
+  
+  .search-form input {
+    min-width: 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    height: 70px;
+    padding: 0 16px;
+  }
+  
+  .nav-links {
+    display: none;
+  }
+
+  .dropdown-toggle {
+    display: block;
+  }
+
+  .search-form {
+    display: none;
+  }
+
+  .brand {
+    font-size: 1.4rem;
+  }
+
+  .logo {
+    height: 45px;
+    width: 45px;
+  }
+
+  .icon-section {
+    gap: 12px;
+  }
+
+  .dropdown.show {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    height: 65px;
+    padding: 0 12px;
+  }
+  
+  .brand {
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+  }
+
+  .logo {
+    height: 40px;
+    width: 40px;
+  }
+
+  .icon-section {
+    gap: 8px;
+  }
+
+  .icon-section i {
+    font-size: 20px;
+  }
+
+  .dropdown-toggle {
+    padding: 6px 8px;
+  }
+
+  .dropdown-toggle .fa-bars {
+    font-size: 22px;
+  }
+}
+
+/* MOBILE DROPDOWN MENU */
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 70px;
+  right: 16px;
+  flex-direction: column;
+  background: #fff;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+  padding: 16px 0;
+  z-index: 200;
+  min-width: 240px;
+  max-width: 90vw;
+  animation: fadeIn 0.3s ease-out;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.dropdown::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  right: 20px;
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid #fff;
+}
+
+.dropdown a {
+  padding: 14px 24px;
+  color: #333;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 0;
+  background: none;
+  transition: all 0.2s ease;
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+.dropdown a:hover,
+.dropdown a:focus {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  color: #007bff;
+  padding-left: 28px;
+}
+
+.dropdown a:active {
+  background: #e9ecef;
+  transform: scale(0.98);
+}
+
+.dropdown.show {
+  display: flex;
+}
+
+/* Enhanced mobile dropdown for touch devices */
+@media (max-width: 768px) {
+  .dropdown {
+    top: 70px;
+    right: 12px;
+    min-width: 260px;
+    padding: 20px 0;
+  }
+  
+  .dropdown a {
+    padding: 16px 24px;
+    font-size: 1.1rem;
+    min-height: 48px; /* Touch-friendly height */
+  }
+  
+  .dropdown a:hover,
+  .dropdown a:focus {
+    padding-left: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dropdown {
+    top: 65px;
+    right: 8px;
+    left: 8px;
+    min-width: auto;
+    max-width: none;
+    width: calc(100vw - 16px);
+  }
+  
+  .dropdown::before {
+    right: 24px;
+  }
+  
+  .dropdown a {
+    padding: 18px 24px;
+    font-size: 1.05rem;
+    min-height: 52px;
+  }
+}
+
+/* Backdrop for mobile menu */
+.dropdown-backdrop {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 199;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.dropdown-backdrop.show {
+  display: block;
+}
+
+/* Improved animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Touch-friendly improvements */
+@media (hover: none) and (pointer: coarse) {
+  .dropdown a:hover {
+    background: none;
+    padding-left: 24px;
+  }
+  
+  .dropdown a:active {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    color: #007bff;
+  }
+}
+
+/* Accessibility improvements */
+.dropdown a:focus {
+  outline: 2px solid #007bff;
+  outline-offset: -2px;
+}
+
+/* Dark mode support for dropdown */
+@media (prefers-color-scheme: dark) {
+  .dropdown {
+    background: #2d3748;
+    border-color: #4a5568;
+  }
+  
+  .dropdown::before {
+    border-bottom-color: #2d3748;
+  }
+  
+  .dropdown a {
+    color: #e2e8f0;
+  }
+  
+  .dropdown a:hover,
+  .dropdown a:focus {
+    background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);
+    color: #90cdf4;
+  }
+}

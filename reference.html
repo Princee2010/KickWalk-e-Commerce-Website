@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Sample Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 0;
+        }
+
+        header, nav, footer {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 8px;
+        }
+
+        form {
+            margin-top: 20px;
+        }
+
+        input, textarea, select {
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .box {
+            width: 200px;
+            height: 100px;
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        footer {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to My Website</h1>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+    <section id="home">
+        <h2>About Us</h2>
+        <p>This is a demo website showing use of all basic HTML and CSS tags.</p>
+        <img src="https://via.placeholder.com/150" alt="Sample Image">
+    </section>
+
+    <section>
+        <h2>Our Features</h2>
+        <ul>
+            <li>Simple layout</li>
+            <li>HTML + CSS only</li>
+            <li>Responsive basics</li>
+        </ul>
+
+        <ol>
+            <li>First item</li>
+            <li>Second item</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Sample Table</h2>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+            </tr>
+            <tr>
+                <td>Alice</td>
+                <td>22</td>
+            </tr>
+            <tr>
+                <td>Bob</td>
+                <td>25</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Contact Us</h2>
+        <form>
+            <label>Name:</label>
+            <input type="text" name="name">
+            
+            <label>Email:</label>
+            <input type="email" name="email">
+            
+            <label>Message:</label>
+            <textarea rows="4"></textarea>
+            
+            <label>Gender:</label>
+            <select>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+            
+            <input type="submit" value="Send">
+        </form>
+    </section>
+
+    <section>
+        <h2>CSS Styled Box</h2>
+        <div class="box">
+            This is a styled box using CSS.
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 My Website</p>
+</footer>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KickWalk - Shoe Store</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: #555;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1600180758890-6be4d4a26082?fit=crop&w=1500&q=80') no-repeat center center/cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 5px #000;
+            font-size: 2rem;
+        }
+
+        .container {
+            padding: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 15px 0 5px;
+        }
+
+        .card p {
+            color: #555;
+        }
+
+        .card button {
+            background-color: #222;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .card button:hover {
+            background-color: #444;
+        }
+
+        .form-section {
+            background-color: #eee;
+            padding: 40px;
+            margin-top: 40px;
+            border-radius: 10px;
+        }
+
+        form label {
+            display: block;
+            margin: 10px 0 5px;
+        }
+
+        form input, form textarea, form select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .social i {
+            margin: 0 10px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                font-size: 1.5rem;
+                padding: 20px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>KickWalk Store</h1>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#collection">Collection</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+    <div>Step into Style with KickWalk 👟</div>
+</section>
+
+<section class="container" id="collection">
+    <h2 style="text-align:center; margin-bottom: 30px;">Our Trending Shoes</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Shoe 1">
+            <h3>Air Max 90</h3>
+            <p>₹5,499</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Shoe 2">
+            <h3>Jordan High</h3>
+            <p>₹7,299</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Shoe 3">
+            <h3>Yeezy Boost</h3>
+            <p>₹12,999</p>
+            <button>Out of Stock</button>
+        </div>
+    </div>
+</section>
+
+<section class="container form-section" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <label for="name">Full Name:</label>
+        <input type="text" required>
+
+        <label for="email">Email:</label>
+        <input type="email" required>
+
+        <label for="message">Message:</label>
+        <textarea rows="4" required></textarea>
+
+        <label for="category">Topic:</label>
+        <select>
+            <option>Product Inquiry</option>
+            <option>Shipping</option>
+            <option>Feedback</option>
+        </select>
+
+        <input type="submit" value="Send Message">
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 KickWalk. All rights reserved.</p>
+    <div class="social">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-twitter"></i>
+    </div>
+</footer>
+
+</body>
+</html>

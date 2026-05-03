@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+  <iframe src="header.html" width="100%" height="100" style="border: none;"></iframe>
+  <link rel="stylesheet" href="About.css">
+
+
+</head>
+
+<body>
+  <header>
+    <h1 align="center">Hello KickWalk</h1>
+    <td align="left">
+      <h1>About Us - KickWalk</h1>
+
+      <p><strong>KickWalk</strong> is your go-to destination for stylish, affordable, and comfortable footwear for men,
+        women, and kids. We believe that the right pair of shoes can transform your confidence, comfort, and your day.
+      </p>
+
+      <h2>Our Mission</h2>
+      <p>We are on a mission to deliver high-quality shoes that not only look good but also feel great. Whether it's a
+        pair of trendy sneakers, classy heels, or durable sports shoes — we’ve got your steps covered.</p>
+
+      <h2>Why Choose Us?</h2>
+      <ul>
+        <li>Wide variety for every age and style</li>
+        <li>Affordable pricing with seasonal offers</li>
+        <li>Trusted quality and comfortable fit</li>
+        <li>Fast delivery and easy returns</li>
+      </ul>
+
+      <h2>Meet Our Team</h2>
+      <p>We’re a passionate team of designers, shoe lovers, and customer-first thinkers who care about style and
+        comfort. Our goal? Helping you walk confidently — one step at a time.</p>
+
+      <h2>Join Our Journey</h2>
+      <p>KickWalk is more than just shoes — it's a step toward confidence, expression, and comfort. Thank you for being
+        a part of our story.</p>
+    </td>
+  </header>
+
+  <div class="faq-banner">
+    <h1 align="center">Frequently Asked Questions</h1>
+  </div>
+
+
+  <button class="ques"> What is KickWalk?</button>
+  <div class="ans">
+    <p>KickWalk is an online footwear store offering a wide variety of men's shoes, from casual sneakers to formal shoes
+      and sports footwear, all at affordable prices.</p>
+  </div>
+
+  <button class="ques">Where is KickWalk based?</button>
+  <div class="ans">
+    <p>KickWalk is an India-based online brand focused on providing stylish and comfortable shoes for every occasion</p>
+  </div>
+
+  <button class="ques"> Are KickWalk shoes genuine and high-quality?</button>
+  <div class="ans">
+    <p>Yes, all products on KickWalk are carefully selected and quality-checked to ensure durability, comfort, and
+      style.</p>
+  </div>
+
+  <button class="ques"> How do I place an order on KickWalk?</button>
+  <div class="ans">
+    <p>Simply browse the product categories, add your desired items to the cart, and proceed to checkout. Registration
+      is quick and easy.</p>
+  </div>
+
+  <button class="ques">What payment methods does KickWalk accept?</button>
+  <div class="ans">
+    <p>We accept various payment methods including UPI, debit/credit cards, and net banking.</p>
+  </div>
+
+  <button class="ques"> Is KickWalk available on mobile devices?</button>
+  <div class="ans">
+    <p>Yes! Our website is fully mobile-responsive, making it easy to shop from your smartphone or tablet.</p>
+  </div>
+
+  </div>
+  <script>
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const questions = document.querySelectorAll(".ques");
+
+      questions.forEach((button) => {
+        button.addEventListener("click", () => {
+          const answer = button.nextElementSibling;
+          answer.style.display = (answer.style.display === "block") ? "none" : "block";
+        });
+      });
+    });
+
+
+  </script>
+</body>
+
+</html>

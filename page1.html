@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Page 1 - Product</title>
+</head>
+<body>
+
+<h1>Men's Sneakers</h1>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVcUOWVlj3SkPifX75VMJBBMU7owokr9OjaA&s" width="100">
+<p>Price: ₹1500</p>
+<p>Size: 8</p>
+
+<button onclick='addToCart({
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVcUOWVlj3SkPifX75VMJBBMU7owokr9OjaA&s",
+    name: "Mens Sneakers",
+    size: "8",
+    quantity: 1,
+    price: 1500
+})'>Add to Cart</button>
+
+<script>
+function addToCart(product) {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    cart.push(product);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    alert("Item added to cart!");
+}
+</script>
+
+<br><br>
+<a href="page2.html">Go to Cart</a>
+
+</body>
+</html>

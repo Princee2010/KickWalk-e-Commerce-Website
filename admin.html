@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="header.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin portal</title>
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar" aria-label="Main">
+      <!-- Logo and Brand -->
+      <div class="logo-section">
+        <a href="KickWalk.html" class="logo-link" aria-label="KickWalk Home" target="content-frame">
+          <img
+            src="https://img.freepik.com/premium-vector/swoosh-letter-kw-logo-design-business-company-identity-water-wave-kw-logo-with-modern-trendy_754537-783.jpg"
+            alt="KickWalk Company Logo" class="logo">
+        </a>
+        <span class="brand">KickWalk</span>
+      </div>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="admin.html" target="content-frame">Home</a></li>
+        <li class="dropdown-parent">
+          <a href="#" target="content-frame" aria-haspopup="true" aria-expanded="false">
+            Product <i class="fas fa-caret-down"></i>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="men_shoes.html" target="content-frame">Men's Shoes</a></li>
+            <li><a href="women_shoes.html" target="content-frame">Women's Shoes</a></li>
+            <li><a href="kid_shoes.html" target="content-frame">Kid's Shoes</a></li>
+            <li><a href="sports_shoes.html" target="content-frame">Sports Shoes</a></li>
+          </ul>
+        </li>
+
+        <li><a href="product_crud.html" target="content-frame">product_crud</a></li>
+        <li><a href="manage_users.php" target="content-frame">user_profile</a></li>
+        <li><a href="logout.php">Logout</a></li>
+        <!-- <li><a href="profile.html">Profiles</a></li> -->
+        <!-- <li><button onclick="toggleTheme()">Theme</button>
+                </li> -->
+      </ul>
+      <!-- Icons and Hamburger -->
+      <div class="icon-section">
+        <!-- Search Bar (visible on desktop) -->
+        <form class="search-form" action="search.html" target="content-frame" role="search">
+          <input type="search" name="query" placeholder="Search..." aria-label="Search products">
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <!-- User / Cart Icons -->
+        <a href="login.php" target="content-frame" aria-label="Login"><i class="fas fa-user"></i></a>
+        <a href="Cart.html" target="content-frame" aria-label="Cart"><i class="fas fa-shopping-cart"></i></a>
+        <!-- Hamburger Menu (mobile only) -->
+        <button class="dropdown-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-dropdown">
+          <i class="fas fa-bars"></i>
+        </button>
+        <div class="dropdown" id="mobile-dropdown">
+          <a href="KickWalk.html" target="_self">Home</a>
+          <a href="men_shoes.html" target="_self">Men's Shoes</a>
+          <a href="women_shoes.html" target="_self">Women's Shoes</a>
+          <a href="kid_shoes.html" target="_self">Kid's Shoes</a>
+          <a href="sports_shoes.html" target="_self">Sports Shoes</a>
+          <a href="Product.html" target="_self">Products</a>
+          <a href="login.html" target="_self">Login</a>
+          <a href="register.html" target="_self">Register</a>
+          <a href="Review.html" target="_self">Reviews</a>
+          <a href="contactus.html" target="_self">Contact</a>
+          <a href="Checkout.html" target="_self">Checkout</a>
+          <a href="About.html" target="_self">About</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+</body>

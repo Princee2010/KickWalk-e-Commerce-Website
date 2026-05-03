@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="men_shoes.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Men's Shoes</title>
+</head>
+
+<body>
+  <iframe src="header.html" width="100%" height="130" style="border: none;"></iframe>
+
+  <h1 align="center">Men's Shoes<span style="color:red;"> Collection</span></h1>
+
+  <div class="products">
+    <!-- Product 1 -->
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVcUOWVlj3SkPifX75VMJBBMU7owokr9OjaA&s"
+        alt="Nike Air">
+      <h3>Nike Air</h3>
+      <p>₹3500</p>
+      <input type="number" min="1" value="1" id="qty1">
+      <button
+        onclick="addToCart('Nike Air', 3500, document.getElementById('qty1').value, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVcUOWVlj3SkPifX75VMJBBMU7owokr9OjaA&s')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2UFH96tW7IJwPRpdv6HPuR7Y79PX_rY2AGg&s"
+        alt="Adidas Runner">
+      <h3>Adidas Runner</h3>
+      <p>₹4200</p>
+      <input type="number" min="1" value="1" id="qty2">
+      <button
+        onclick="addToCart('Adidas Runner', 4200, document.getElementById('qty2').value, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2UFH96tW7IJwPRpdv6HPuR7Y79PX_rY2AGg&s')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQygh0nqZNronJC9A3hCfdPDjW5rPrtfXHUQQ&s"
+        alt="Puma Street">
+      <h3>Puma Street</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty3">
+      <button
+        onclick="addToCart('Puma Street', 2800, document.getElementById('qty3').value, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQygh0nqZNronJC9A3hCfdPDjW5rPrtfXHUQQ&s')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="card">
+      <img src="https://sportsstation.in/cdn/shop/collections/new_balance_men_footwear.webp?v=1744004465"
+        alt="Nike Air">
+      <h3>Nike Air</h3>
+      <p>₹3500</p>
+      <input type="number" min="1" value="1" id="qty4">
+      <button
+        onclick="addToCart('Nike Air', 3500, document.getElementById('qty4').value, 'https://sportsstation.in/cdn/shop/collections/new_balance_men_footwear.webp?v=1744004465')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="card">
+      <img src="https://images.meesho.com/images/products/52073089/ccajh_512.webp" alt="Adidas Runner">
+      <h3>Adidas Runner</h3>
+      <p>₹4200</p>
+      <input type="number" min="1" value="1" id="qty5">
+      <button
+        onclick="addToCart('Adidas Runner', 4200, document.getElementById('qty5').value, 'https://images.meesho.com/images/products/52073089/ccajh_512.webp')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="card">
+      <img src="https://baccabucci.com/cdn/shop/products/MG_8831_6983b4ff-5d28-4d59-a03e-f55bce226ad7.jpg?v=1635422651"
+        alt="Puma Street">
+      <h3>Puma Street</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty6">
+      <button
+        onclick="addToCart('Puma Street', 2800, document.getElementById('qty6').value, 'https://baccabucci.com/cdn/shop/products/MG_8831_6983b4ff-5d28-4d59-a03e-f55bce226ad7.jpg?v=1635422651')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 7 -->
+    <div class="card">
+      <img src="https://images.meesho.com/images/products/547172719/sgo6l_512.webp" alt="Air Jordan">
+      <h3>Air Jordan</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty7">
+      <button
+        onclick="addToCart('Air Jordan', 2800, document.getElementById('qty7').value, 'https://images.meesho.com/images/products/547172719/sgo6l_512.webp')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 8 -->
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLTuJXOSZjnllXBIJTnRmIyuUEbKy4kdcpA&s"
+        alt="Puma Street">
+      <h3>Puma Street</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty8">
+      <button
+        onclick="addToCart('Puma Street', 2800, document.getElementById('qty8').value, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLTuJXOSZjnllXBIJTnRmIyuUEbKy4kdcpA&s')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 9 -->
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0ElsBAYBdemzn6SJbDo_N5Eqt4Z4W_WrBsQ&s"
+        alt="Adidas Street">
+      <h3>Adidas Street</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty9">
+      <button
+        onclick="addToCart('Adidas Street', 2800, document.getElementById('qty9').value, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0ElsBAYBdemzn6SJbDo_N5Eqt4Z4W_WrBsQ&s')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 10 -->
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBMJhsPFEHOCR9EhBjK_BZ6JS1twWxQmUzsg&s"
+        alt="Nike Street">
+      <h3>Nike Street</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty10">
+      <button
+        onclick="addToCart('Nike Street', 2800, document.getElementById('qty10').value, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBMJhsPFEHOCR9EhBjK_BZ6JS1twWxQmUzsg&s')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 11 -->
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqjptKeKb8DzHbx8wNN5fB6XYM2zPH_oV9Ug&s"
+        alt="Puma Street">
+      <h3>Puma Street</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty11">
+      <button
+        onclick="addToCart('Puma Street', 2800, document.getElementById('qty11').value, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqjptKeKb8DzHbx8wNN5fB6XYM2zPH_oV9Ug&s')">Add
+        to Cart</button>
+    </div>
+
+    <!-- Product 12 -->
+    <div class="card">
+      <img
+        src="https://fausto.in/cdn/shop/products/FST_KI-702_BROWN_1_a5c719e3-5515-4f45-a3f6-5908c1d29dc3_400x.jpg?v=1703576624"
+        alt="Fromal Street">
+      <h3>Fromal Street</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty12">
+      <button
+        onclick="addToCart('Fromal Street', 2800, document.getElementById('qty12').value, 'https://fausto.in/cdn/shop/products/FST_KI-702_BROWN_1_a5c719e3-5515-4f45-a3f6-5908c1d29dc3_400x.jpg?v=1703576624')">Add
+        to Cart</button>
+    </div>
+
+        <!-- Product 13 -->
+         <div class="card">
+      <img
+        src="https://cdn.luxe.digital/media/20230927084701/best-jordans-of-all-time-ranking-list-luxe-digital-1200x600.jpg.webp"
+        alt="Air Jorden"><br><br><br><br><br>
+      <h3>Air Jorden</h3>
+      <p>₹2800</p>
+      <input type="number" min="1" value="1" id="qty12">
+      <button
+        onclick="addToCart('Air Jorden', 2800, document.getElementById('qty12').value, 'https://cdn.luxe.digital/media/20230927084701/best-jordans-of-all-time-ranking-list-luxe-digital-1200x600.jpg.webp')">Add
+        to Cart</button>
+    </div>
+  </div>
+
+
+  <script>
+    function addToCart(name, price, qty, image) {
+      qty = parseInt(qty);
+      if (isNaN(qty) || qty <= 0) {
+        alert("Please enter a valid quantity");
+        return;
+      }
+
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      let existing = cart.find(item => item.image === image);
+
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        cart.push({ name, price, qty, image });
+      }
+
+      localStorage.setItem("cart", JSON.stringify(cart));
+      alert(name + " added to cart!");
+    }
+  </script>
+</body>
+
+</html>

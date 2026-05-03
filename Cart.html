@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>My Cart</title>
+  <link rel="stylesheet" href="cart.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+  <iframe src="header.html" width="100%" height="130" style="border: none;"></iframe>
+
+  <h1>🛒 My Cart</h1>
+
+  <div id="cart-container"></div>
+  <div class="total" id="cart-total"></div>
+
+  <form action="place_order.html" method="GET">
+    <button type="submit">Place Order</button>
+  </form>
+
+  <script>
+    function addToCart(name, price, image) {
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      let existing = cart.find(item => item.image === image); // match by image
+
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ name, price, qty: 1, image: image });
+      }
+
+      localStorage.setItem("cart", JSON.stringify(cart));
+      alert(name + " added to cart!");
+    }
+
+    function loadCart() {
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      let container = document.getElementById("cart-container");
+      let totalDiv = document.getElementById("cart-total");
+
+      if (cart.length === 0) {
+        container.innerHTML = "<div class='empty'>Your cart is empty!</div>";
+        totalDiv.innerHTML = "";
+        return;
+      }
+
+      let table = "<table><tr><th>Image</th><th>Product</th><th>Price</th><th>Qty</th><th>Subtotal</th><th>Action</th></tr>";
+      let total = 0;
+
+      cart.forEach((item, index) => {
+        let subtotal = item.price * item.qty;
+        total += subtotal;
+        table += `
+          <tr>
+            <td><img src="${item.image}" alt="${item.name}" width="60"></td>
+            <td>${item.name}</td>
+            <td>₹${item.price}</td>
+            <td>
+              <input type="number" min="1" value="${item.qty}" onchange="updateQty(${index}, this.value)">
+            </td>
+            <td>₹${subtotal}</td>
+            <td><button onclick="removeItem(${index})">Remove</button></td>
+          </tr>
+        `;
+      });
+
+      table += "</table>";
+      container.innerHTML = table;
+      totalDiv.innerHTML = "<h3>Total: ₹" + total + "</h3>";
+    }
+
+    function removeItem(index) {
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      cart.splice(index, 1);
+      localStorage.setItem("cart", JSON.stringify(cart));
+      loadCart();
+    }
+
+    function updateQty(index, newQty) {
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      newQty = parseInt(newQty);
+
+      if (isNaN(newQty) || newQty <= 0) {
+        alert("Quantity must be at least 1");
+        loadCart(); 
+        return;
+      }
+
+      cart[index].qty = newQty;
+      localStorage.setItem("cart", JSON.stringify(cart));
+      loadCart();
+    }
+
+    window.onload = loadCart;
+  </script>
+</body>
+</html>

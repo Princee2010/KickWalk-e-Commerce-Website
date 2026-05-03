@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Search | KickWalk</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f0f0;
+      color: #333;
+    }
+
+    iframe {
+      width: 100%;
+      height: 130px;
+      border: none;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    form {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    input[type="text"] {
+      padding: 10px;
+      width: 60%;
+      max-width: 400px;
+      border: 1px solid #aaa;
+      border-radius: 4px;
+    }
+
+    button {
+      padding: 10px 16px;
+      background-color: #333;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-left: 10px;
+    }
+
+    button:hover {
+      background-color: #555;
+    }
+
+    .results {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .product {
+      background-color: white;
+      padding: 15px;
+      border-radius: 8px;
+      width: 220px;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .product img {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    .product b {
+      display: block;
+      margin: 10px 0 5px;
+    }
+
+    .product-price {
+      color: green;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <iframe src="header.html"></iframe>
+
+  <div class="container">
+    <h1>Search Products</h1>
+
+    <form action="search.html" method="GET">
+      <input type="text" name="query" placeholder="Search for shoes...">
+      <button type="submit">Search</button>
+    </form>
+
+    <hr>
+
+    <h2>Search Results for: <i>sneakers</i></h2>
+
+    <div class="results">
+      <div class="product">
+        <img src="https://sneakerbardetroit.com/wp-content/uploads/2022/01/Reebok-Question-Mid-Blue-Toe-GX0227-Release-Date.jpeg" alt="Classic Sneakers">
+        <b>Classic Sneakers</b>
+        <div class="product-price">₹999</div>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="https://sneakernews.com/wp-content/uploads/2021/12/reebok-question-low-michigan-GY4579-release-date-3.jpg" alt="High-Top Sneakers">
+        <b>High-Top Sneakers</b>
+        <div class="product-price">₹1299</div>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
